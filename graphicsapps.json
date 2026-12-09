@@ -1,3 +1,4 @@
+
 {
   "schemaVersion": 1,
   "enabled": true,
@@ -35,7 +36,7 @@
         {
           "type": "video",
           "enabled": true,
-          "src": "https://boktoss2345.github.io/Video-Maker-Studio-Editor-Cut-Merge3655/assets/0828.mp4",
+          "src": "https://boktoss2345.github.io/Offline-Video-Collection-and-Explorer-63548748/assets/0828.mp4",
           "autoplay": true,
           "loop": true,
           "muted": true,
@@ -82,7 +83,7 @@
         {
           "type": "video",
           "enabled": true,
-          "src": "https://boktoss2345.github.io/Video-Maker-Studio-Editor-Cut-Merge3655/assets/videos12456.mp4",
+          "src": "https://boktoss2345.github.io/Offline-Video-Collection-and-Explorer-63548748/assets/videos12456.mp4",
           "autoplay": true,
           "loop": true,
           "muted": true,
@@ -129,7 +130,7 @@
         {
           "type": "image",
           "enabled": true,
-          "src": "https://boktoss2345.github.io/Video-Maker-Studio-Editor-Cut-Merge3655/assets/images5646.png",
+          "src": "https://boktoss2345.github.io/Offline-Video-Collection-and-Explorer-63548748/assets/images5646.png",
           "widthPercent": 82,
           "maxWidthDp": 420,
           "contentScale": "fit",
@@ -172,7 +173,7 @@
         {
           "type": "video",
           "enabled": true,
-          "src": "https://boktoss2345.github.io/Video-Maker-Studio-Editor-Cut-Merge3655/assets/635574568.mp4",
+          "src": "https://boktoss2345.github.io/Offline-Video-Collection-and-Explorer-63548748/assets/635574568.mp4",
           "autoplay": true,
           "loop": true,
           "muted": true,
@@ -219,7 +220,7 @@
         {
           "type": "image",
           "enabled": true,
-          "src": "https://boktoss2345.github.io/Video-Maker-Studio-Editor-Cut-Merge3655/assets/44585554.png",
+          "src": "https://boktoss2345.github.io/Offline-Video-Collection-and-Explorer-63548748/assets/44585554.png",
           "widthPercent": 82,
           "maxWidthDp": 420,
           "contentScale": "fit",
