@@ -128,51 +128,6 @@
     },
 
     {
-      "id": "capcut_image_03",
-      "enabled": true,
-      "elements": [
-        {
-          "type": "image",
-          "enabled": true,
-          "src": "https://boktoss2345.github.io/Offline-Video-Collection-and-Explorer-63548748/assets/44585554.png",
-          "widthPercent": 90,
-          "maxWidthDp": 960,
-          "maxHeightPercent": 65,
-          "maintainAspectRatio": true,
-          "contentScale": "fit",
-          "cornerRadiusDp": 20,
-          "clickable": true,
-          "url": "amzn://apps/android?initiatePurchaseFlow=true&asin=B0H7SBR4MW"
-        },
-        {
-          "type": "button",
-          "enabled": true,
-          "text": "DOWNLOAD\nCapcut Without Ads",
-          "backgroundColor": "#FFD400",
-          "textColor": "#000000",
-          "textSizeSp": 18,
-          "bold": true,
-          "widthPercent": 85,
-          "maxWidthDp": 600,
-          "heightDp": 64,
-          "cornerRadiusDp": 16,
-          "marginTopDp": 12,
-          "gravity": "center",
-          "clickable": true,
-          "url": "amzn://apps/android?initiatePurchaseFlow=true&asin=B0H7SBR4MW"
-        },
-        {
-          "type": "countdown",
-          "enabled": true,
-          "seconds": 25,
-          "style": "circle",
-          "position": "topRight",
-          "autoCloseAtZero": true
-        }
-      ]
-    },
-
-    {
       "id": "amazon_video_04",
       "enabled": true,
       "elements": [
@@ -197,51 +152,6 @@
           "type": "button",
           "enabled": true,
           "text": "DOWNLOAD CapCut",
-          "backgroundColor": "#FFD400",
-          "textColor": "#000000",
-          "textSizeSp": 18,
-          "bold": true,
-          "widthPercent": 85,
-          "maxWidthDp": 600,
-          "heightDp": 64,
-          "cornerRadiusDp": 16,
-          "marginTopDp": 12,
-          "gravity": "center",
-          "clickable": true,
-          "url": "amzn://apps/android?initiatePurchaseFlow=true&asin=B0HJRC1J38"
-        },
-        {
-          "type": "countdown",
-          "enabled": true,
-          "seconds": 25,
-          "style": "circle",
-          "position": "topRight",
-          "autoCloseAtZero": true
-        }
-      ]
-    },
-
-    {
-      "id": "amazon_image_05",
-      "enabled": true,
-      "elements": [
-        {
-          "type": "image",
-          "enabled": true,
-          "src": "https://boktoss2345.github.io/Offline-Video-Collection-and-Explorer-63548748/assets/44585554.png",
-          "widthPercent": 90,
-          "maxWidthDp": 960,
-          "maxHeightPercent": 65,
-          "maintainAspectRatio": true,
-          "contentScale": "fit",
-          "cornerRadiusDp": 20,
-          "clickable": true,
-          "url": "amzn://apps/android?initiatePurchaseFlow=true&asin=B0HJRC1J38"
-        },
-        {
-          "type": "button",
-          "enabled": true,
-          "text": "DOWNLOAD CapCut APP",
           "backgroundColor": "#FFD400",
           "textColor": "#000000",
           "textSizeSp": 18,
