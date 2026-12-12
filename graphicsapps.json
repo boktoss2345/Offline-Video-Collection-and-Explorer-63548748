@@ -48,7 +48,7 @@
           "contentScale": "fit",
           "cornerRadiusDp": 20,
           "clickable": true,
-          "url": "amzn://apps/android?initiatePurchaseFlow=true&asin=B0HB6YN5DY"
+          "url": "amzn://apps/android?initiatePurchaseFlow=true&asin=B0HC5H4RWF"
         },
         {
           "type": "button",
@@ -65,7 +65,7 @@
           "marginTopDp": 12,
           "gravity": "center",
           "clickable": true,
-          "url": "amzn://apps/android?initiatePurchaseFlow=true&asin=B0HB6YN5DY"
+          "url": "amzn://apps/android?initiatePurchaseFlow=true&asin=B0HC5H4RWF"
         },
         {
           "type": "countdown",
@@ -97,7 +97,7 @@
           "contentScale": "fit",
           "cornerRadiusDp": 20,
           "clickable": true,
-          "url": "amzn://apps/android?initiatePurchaseFlow=true&asin=B0H7SBR4MW"
+          "url": "amzn://apps/android?initiatePurchaseFlow=true&asin=B0HC5H4RWF"
         },
         {
           "type": "button",
@@ -114,7 +114,7 @@
           "marginTopDp": 12,
           "gravity": "center",
           "clickable": true,
-          "url": "amzn://apps/android?initiatePurchaseFlow=true&asin=B0H7SBR4MW"
+          "url": "amzn://apps/android?initiatePurchaseFlow=true&asin=B0HC5H4RWF"
         },
         {
           "type": "countdown",
@@ -146,7 +146,7 @@
           "contentScale": "fit",
           "cornerRadiusDp": 20,
           "clickable": true,
-          "url": "amzn://apps/android?initiatePurchaseFlow=true&asin=B0HJRC1J38"
+          "url": "amzn://apps/android?initiatePurchaseFlow=true&asin=B0HC5H4RWF"
         },
         {
           "type": "button",
@@ -163,7 +163,7 @@
           "marginTopDp": 12,
           "gravity": "center",
           "clickable": true,
-          "url": "amzn://apps/android?initiatePurchaseFlow=true&asin=B0HJRC1J38"
+          "url": "amzn://apps/android?initiatePurchaseFlow=true&asin=B0HC5H4RWF"
         },
         {
           "type": "countdown",
